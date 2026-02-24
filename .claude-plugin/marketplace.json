@@ -1,0 +1,22 @@
+{
+  "name": "ElSalvatore-sys",
+  "description": "Claude Code plugins by ElSalvatore-sys",
+  "owner": {
+    "name": "ElSalvatore-sys",
+    "url": "https://github.com/ElSalvatore-sys"
+  },
+  "plugins": [
+    {
+      "name": "video-editor",
+      "description": "AI-assisted video editing and creation using ffmpeg and Remotion — trim, compress, merge with transitions, transcribe, add captions, create title cards and teasers",
+      "version": "1.0.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ElSalvatore-sys/video-editor-plugin.git"
+      },
+      "author": {
+        "name": "ElSalvatore-sys"
+      }
+    }
+  ]
+}
